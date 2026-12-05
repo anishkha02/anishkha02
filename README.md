@@ -1,13 +1,13 @@
 <h1 align="center">Hi 👋, I'm Anishkha Chaudhary</h1>
-<h3 align="center">A passionate FLutter developer from India</h3>
+<h3 align="center">A passionate Data Analyst from India</h3>
 
 <p align="left"> <img src="https://komarev.com/ghpvc/?username=anishkha02&label=Profile%20views&color=0e75b6&style=flat" alt="anishkha02" /> </p>
 
 <!-- <p align="left"> <a href="https://github.com/ryo-ma/github-profile-trophy"><img src="https://github-profile-trophy.vercel.app/?username=anishkha02" alt="anishkha02" /></a> </p> -->
 
-- 🌱 I’m currently learning **Cloud Computing**
+- 🌱 I’m currently learning **AI**
 
-- 💬 Ask me about **Flutter**
+- 💬 Ask me about **Data**
 
 - 📫 How to reach me **Anishkha0208@gmail.com**
 
